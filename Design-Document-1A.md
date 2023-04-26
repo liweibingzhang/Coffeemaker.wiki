@@ -26,17 +26,22 @@ This design leaves open the possibility to add better security in the future, by
 # Frontend Design Elements (Static and Dynamic) 
 
 ### Login as a User (UC10)
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/main/images/Login%20Wireframe.png)
+![Login Wireframe](https://user-images.githubusercontent.com/101506659/234639199-4f8ebe17-f69e-43d5-8f7f-bbd85f23e744.png)
+
+
 
 ### Create Account (UC8)
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/main/images/TP-CreateUser-Wireframe.png)
+![TP-CreateUser-Wireframe](https://user-images.githubusercontent.com/101506659/234639225-8058fb85-7bb5-4724-a3e7-2f6389bc23c1.png)
+
 
 # Backend Design Elements (Static Design and Dynamic Design)
 ## Old UML Diagram 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/main/images/UML-For-Adding-New-Ingredients.png)
+![UML-For-Adding-New-Ingredients](https://user-images.githubusercontent.com/101506659/234639354-d0ad13ea-cdf3-4f19-820a-626f8bf2ef1b.png)
+
 
 ## UML Diagram for Login and Account Creation (UC8 and UC10)
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/main/images/StaticDesignIteration1.png)
+![StaticDesignIteration1](https://user-images.githubusercontent.com/101506659/234639384-96de39b4-5461-4397-97e1-831a5c130254.png)
+
 
 Changes:
 * Added CoffeemakerUser abstract class in models.
