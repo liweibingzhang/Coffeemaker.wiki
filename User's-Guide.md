@@ -3,19 +3,23 @@
 ### Creating an account
 Assuming you do not already have an account with the Coffeemaker system, click the "Sign up" button from the login page to be redirected to the Sign Up page.
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide3.png)
+![userguide3](https://user-images.githubusercontent.com/101506659/234642093-647366d1-2f15-4770-95ee-31a0cfb31d6c.png)
+
 <br>
 From there, provide a username and password for the account, also choose the correct user type option. If the username is already taken, you will be alerted by a dialog box and the account will not be created. Another error will be displayed if both password fields' passwords do not match. 
 
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/main/images/UserGuide7.png)
+![UserGuide7](https://user-images.githubusercontent.com/101506659/234642185-7c616184-7338-47ee-b453-5d8a4aab1de6.png)
 <br>
 After successfully signing up, you will be redirected to either the staff or customer homepage depending on what option was selected, this will be the future homepage for every session  tied to that user
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide7.png)
+
 <br>
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide6.png)
+
+![userguide7 (1)](https://user-images.githubusercontent.com/101506659/234642324-bfd62aff-fc96-43f4-ad3e-9ffad3983a38.png)
 <br>
+
+![userguide6](https://user-images.githubusercontent.com/101506659/234642366-42584733-4052-4dc0-91f7-ca92a4c1453d.png)
 
 ### Logging in
 Assuming that an account for the user is already created and that the user is not logged in. Input the username and password for that account. If the credentials are invalid the user will be prompted with an error message. If the login was successful the user will be redirected to the homepage for whichever user type the account is registered as.
@@ -30,14 +34,14 @@ From any page accessible by a user, there is a button labeled "Home" that will r
 ### Sending an Order
 From the customer home page, select the "Send a Order" link to be redirected to the order system page.
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide9.png)
+![userguide9](https://user-images.githubusercontent.com/101506659/234642591-7c88584e-aef7-4333-a5b5-347de95cb836.png)
 <br>
 
 On this page, you can select any recipe from all the recipes in the system to add to your order. You can also select how much of that recipe to have in your order using the number field below it. You also have the total cost of the order below all the items, you will need to provide the exact cost or more for your order to submit.
 
 You can use the "+" button to add another item to the order, keep in mind if you add two separate instances of the same recipe in the same order then upon submitting the order you will be prompted with a message telling you that "Duplicate Items not allowed.".
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/main/images/UserGuide9.png)
+![UserGuide9 (1)](https://user-images.githubusercontent.com/101506659/234642670-cd6dccbf-89f2-4f21-8da4-ef07b6129cc6.png)
 <br>
 
 You can use the "-" button to remove items from the order, keeping in mind that there must always be at least one order so you are not able to remove the first option.
