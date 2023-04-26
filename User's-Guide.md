@@ -94,7 +94,7 @@ From the Staff, homepage selects the "History of Orders" option.
 
 On this page, you can see the complete history of orders in the system. Each order displays the username of the customer, the time and date, the order contents, the status, and the total costs of the order. Additionally, the page keeps track of the total money earned by the orders below the table.
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide1.png)
+![userguide1](https://user-images.githubusercontent.com/101506659/234665519-4d0a07de-eda8-4649-9816-ef82f96b8fff.png)
 <br>
 
 
