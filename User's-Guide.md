@@ -51,7 +51,8 @@ Any missing fields in the form will cause the submit button to prompt the user t
 If the amount provided for the order is less than the costs, the user will be prompted to pay the correct amount. If the amount provided is greater than the total costs then the user is given the correct change of their payment.
 
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/main/images/UserGuide10.png)
+![UserGuide10](https://user-images.githubusercontent.com/101506659/234665008-617602b0-9f7b-43bb-8be6-9a8aa7dead00.png)
+
 <br>
 
 ### View/Pick Up Order
@@ -59,7 +60,7 @@ From the customer home page, select the "View/Pick Up Order" button to view all 
 
 On this page, you can choose any order from the drop-down, each labeled by the time in which they were ordered from oldest to newest. After selecting an order, you can then see the status of the order and the order contents.
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide17.png)
+![userguide17](https://user-images.githubusercontent.com/101506659/234665203-170370ff-bc07-4961-a0b6-3472cefd9490.png)
 <br>
 The status of "Ordered" indicates that the order has been ordered but not fulfilled by staff yet, the status of "Fulfilled" indicates that the order was fulfilled by staff and can be picked up, lastly the status of "Picked Up" indicates that the order was both fulfilled and picked up. The only state in which an order can be picked up from the customer is the status of "Fulfilled", after being picked up the order cannot be modified in any way and exists in the system solely for logging purposes.
 
@@ -67,7 +68,7 @@ Note, if an order with the "Fulfilled" status has the submit button greyed out, 
 
 To pick up a "Fulfilled" order, click the "Pickup" button, this is to pick up the order and updates the order status. Upon picking up an order, the selected order will be reset to the first order in the list. If you selected the picked-up order you will see its status was updated.
 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide13.png)
+![userguide13](https://user-images.githubusercontent.com/101506659/234665284-947c99da-501e-4f1d-a994-62df937af2a4.png)
 <br>
 
 ## Staff 
@@ -75,7 +76,7 @@ To pick up a "Fulfilled" order, click the "Pickup" button, this is to pick up th
 From the Staff homepage, select the "Fulfill Order" option.
 
 On this page there is a drop-down that contains all orders in the system, they are distinguished by the name of the client and the date and time of placement. 
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide14.png)
+![userguide14](https://user-images.githubusercontent.com/101506659/234665325-8e90997b-b45b-4a57-9727-1b902580d83d.png)
 <br>
 
 After selecting an order, the status and contents of the order are displayed to the user. The three possible statuses are "Ordered", "Fulfilled", and "Picked Up". The only state in which an order can be fulfilled is the "Ordered: status. 
@@ -84,8 +85,9 @@ Note, if an order with the "Ordered" status has the submit button greyed out, se
 
 
 Click the "Submit" button to fulfill the order, this will update the status and refresh the list. If you switch back to the order the status will be updated.
-![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-213-2/blob/development/images/userguide15.png)
+![userguide15](https://user-images.githubusercontent.com/101506659/234665360-4996a84a-e62c-47a9-aafd-5b46137eb9a1.png)
 <br>
+
 
 ### Viewing Order History
 From the Staff, homepage selects the "History of Orders" option.
